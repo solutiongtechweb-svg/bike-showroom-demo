@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Premium Bike Showroom - Discover your dream ride. Sports, Cruisers, Electric Bikes and more. Visit us for the best deals and test rides.">
+    <title>Velocity Motors | Premium Bike Showroom</title>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="loader-circle"></div>
+            <h2 class="logo">VELOCITY<span>MOTORS</span></h2>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header id="header">
+        <a href="#" class="logo">VELOCITY<span>MOTORS</span></a>
+        <nav class="nav-links">
+            <a href="#home" class="active">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#about">About</a>
+            <a href="#emi">EMI Calculator</a>
+            <a href="#contact">Contact</a>
+        </nav>
+        <div class="nav-btns">
+            <button class="btn-primary" onclick="openModal()">Book Test Ride</button>
+            <div class="mobile-toggle" id="mobile-menu-btn">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <div class="close-menu" id="close-menu-btn"><i class="fas fa-times"></i></div>
+        <nav class="mobile-nav-links">
+            <a href="#home">Home</a>
+            <a href="#collection">Collection</a>
+            <a href="#about">About</a>
+            <a href="#emi">EMI Calculator</a>
+            <a href="#contact">Contact</a>
+            <button class="btn-primary" onclick="openModal()">Book Test Ride</button>
+        </nav>
+    </div>
+
+    <main>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h4 class="fade-up">Precision Meets Passion</h4>
+            <h1 class="fade-up">RIDE YOUR DREAM <span>BIKE TODAY</span></h1>
+            <p class="fade-up">Experience the ultimate thrill with our premium collection of superbikes, cruisers, and electric motors. Engineered for performance, designed for style.</p>
+            <div class="hero-actions fade-up">
+                <a href="#collection" class="btn-primary">Explore Collection</a>
+                <a href="#contact" class="btn-outline">Enquire Now</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Stats -->
+    <section class="stats">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <h3>15+</h3>
+                <p>Years Experience</p>
+            </div>
+            <div class="stat-item">
+                <h3>50k+</h3>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat-item">
+                <h3>25+</h3>
+                <p>Global Brands</p>
+            </div>
+            <div class="stat-item">
+                <h3>24/7</h3>
+                <p>Service Support</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="about-img">
+                <img src="assets/hero_superbike_1777653855337.png" alt="Showroom Interior" style="filter: grayscale(0.5) contrast(1.2);">
+            </div>
+            <div class="about-content">
+                <div class="section-header" style="text-align: left;">
+                    <h2>Velocity Motors</h2>
+                    <p>Your Premier Destination for Two-Wheeled Excellence</p>
+                </div>
+                <p>At Velocity Motors, we believe that a bike is more than just a mode of transport – it's a statement of freedom and style. Since 2008, we have been providing Indian riders with the world's most iconic brands and cutting-edge technology.</p>
+                <div class="stats-grid">
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Genuine Parts</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>5 Star</h3>
+                        <p>Service Rating</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Bike Collection -->
+    <section class="collection" id="collection">
+        <div class="section-header">
+            <h2>Our Collection</h2>
+            <p>Find the perfect machine for your lifestyle</p>
+        </div>
+
+        <div class="filter-tabs">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="sports">Sports</button>
+            <button class="filter-btn" data-filter="cruiser">Cruiser</button>
+            <button class="filter-btn" data-filter="electric">Electric</button>
+            <button class="filter-btn" data-filter="scooter">Scooters</button>
+        </div>
+
+        <div class="bike-grid">
+            <!-- Bike Card 1 -->
+            <div class="bike-card" data-category="sports">
+                <div class="bike-img">
+                    <span class="bike-badge">Best Seller</span>
+                    <img src="assets/sports_bike_model_1777653872176.png" alt="Ninja ZX-10R">
+                </div>
+                <div class="bike-info">
+                    <h3>Velocity Ninja RR</h3>
+                    <div class="bike-price">₹ 16,50,000</div>
+                    <div class="bike-specs">
+                        <span><i class="fas fa-engine"></i> 998cc</span>
+                        <span><i class="fas fa-gauge-high"></i> 299 km/h</span>
+                        <span><i class="fas fa-gas-pump"></i> 12 km/l</span>
+                    </div>
+                </div>
+                <div class="bike-card-actions">
+                    <button class="btn-primary" style="flex:1" onclick="openModal()">Book Now</button>
+                    <button class="btn-outline" style="padding: 0.8rem;"><i class="fas fa-info-circle"></i></button>
+                </div>
+            </div>
+
+            <!-- Bike Card 2 -->
+            <div class="bike-card" data-category="cruiser">
+                <div class="bike-img">
+                    <img src="assets/cruiser_bike_model_1777653893110.png" alt="Thunderbird 650">
+                </div>
+                <div class="bike-info">
+                    <h3>Chrome Cruiser DX</h3>
+                    <div class="bike-price">₹ 8,75,000</div>
+                    <div class="bike-specs">
+                        <span><i class="fas fa-engine"></i> 650cc</span>
+                        <span><i class="fas fa-gauge-high"></i> 180 km/h</span>
+                        <span><i class="fas fa-gas-pump"></i> 25 km/l</span>
+                    </div>
+                </div>
+                <div class="bike-card-actions">
+                    <button class="btn-primary" style="flex:1" onclick="openModal()">Book Now</button>
+                    <button class="btn-outline" style="padding: 0.8rem;"><i class="fas fa-info-circle"></i></button>
+                </div>
+            </div>
+
+            <!-- Bike Card 3 -->
+            <div class="bike-card" data-category="electric">
+                <div class="bike-img">
+                    <span class="bike-badge">Eco Friendly</span>
+                    <img src="assets/electric_bike_model_1777653910801.png" alt="Volt Alpha">
+                </div>
+                <div class="bike-info">
+                    <h3>Volt Alpha S</h3>
+                    <div class="bike-price">₹ 1,95,000</div>
+                    <div class="bike-specs">
+                        <span><i class="fas fa-bolt"></i> 5.0 kWh</span>
+                        <span><i class="fas fa-gauge-high"></i> 110 km/h</span>
+                        <span><i class="fas fa-charging-station"></i> 150 km</span>
+                    </div>
+                </div>
+                <div class="bike-card-actions">
+                    <button class="btn-primary" style="flex:1" onclick="openModal()">Book Now</button>
+                    <button class="btn-outline" style="padding: 0.8rem;"><i class="fas fa-info-circle"></i></button>
+                </div>
+            </div>
+
+            <!-- Bike Card 4 -->
+            <div class="bike-card" data-category="scooter">
+                <div class="bike-img">
+                    <img src="assets/scooter_model_1777653960055.png" alt="Urban Glide">
+                </div>
+                <div class="bike-info">
+                    <h3>Urban Glide Elite</h3>
+                    <div class="bike-price">₹ 1,20,000</div>
+                    <div class="bike-specs">
+                        <span><i class="fas fa-bolt"></i> 3.5 kWh</span>
+                        <span><i class="fas fa-gauge-high"></i> 85 km/h</span>
+                        <span><i class="fas fa-charging-station"></i> 120 km</span>
+                    </div>
+                </div>
+                <div class="bike-card-actions">
+                    <button class="btn-primary" style="flex:1" onclick="openModal()">Book Now</button>
+                    <button class="btn-outline" style="padding: 0.8rem;"><i class="fas fa-info-circle"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EMI Calculator -->
+    <section class="emi-section" id="emi">
+        <div class="section-header">
+            <h2>EMI Calculator</h2>
+            <p>Plan your dream purchase easily</p>
+        </div>
+        <div class="emi-container">
+            <div class="emi-form">
+                <div class="input-group">
+                    <label>Loan Amount (₹)</label>
+                    <input type="number" id="loan-amount" value="500000">
+                </div>
+                <div class="input-group">
+                    <label>Interest Rate (%)</label>
+                    <input type="number" id="interest-rate" value="9.5">
+                </div>
+                <div class="input-group">
+                    <label>Tenure (Years)</label>
+                    <input type="number" id="tenure" value="3">
+                </div>
+                <button class="btn-primary" style="width:100%" id="calc-btn">Calculate EMI</button>
+            </div>
+            <div class="emi-result">
+                <p>Your Monthly EMI</p>
+                <div class="emi-val" id="emi-output">₹ 16,014</div>
+                <p style="margin-top:10px; color:var(--text-muted)">Total Interest: <span id="total-interest">₹ 76,504</span></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offers Section -->
+    <section class="offers">
+        <div class="section-header">
+            <h2>Exclusive Offers</h2>
+            <p>Limited time deals you can't miss</p>
+        </div>
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+            <div style="background: linear-gradient(45deg, #1a1a1a, #000); padding: 3rem; border-radius: 20px; border: 1px solid var(--primary);">
+                <h3>Summer Flash Sale</h3>
+                <p style="margin: 15px 0; color: var(--text-muted);">Get up to ₹ 50,000 off on select sports models. Valid till May 31st.</p>
+                <button class="btn-primary">Claim Offer</button>
+            </div>
+            <div style="background: linear-gradient(45deg, #1a1a1a, #000); padding: 3rem; border-radius: 20px; border: 1px solid var(--primary);">
+                <h3>Exchange Bonus</h3>
+                <p style="margin: 15px 0; color: var(--text-muted);">Switch to Electric! Get best resale value + ₹ 10,000 exchange bonus.</p>
+                <button class="btn-primary">Enquire Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="section-header">
+            <h2>Get In Touch</h2>
+            <p>Visit our showroom or send us an enquiry</p>
+        </div>
+        <div class="contact-wrapper">
+            <div class="contact-info">
+                <div class="contact-info-card">
+                    <div class="contact-item">
+                        <i class="fas fa-location-dot"></i>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Plot No. 42, G-Tech Road, Automotive Hub, Mumbai, India</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+91 98765 43210</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@velocitymotors.in</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Mon - Sat: 9:00 AM - 8:00 PM<br>Sun: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div style="margin-top: 2rem; border-radius: 15px; overflow: hidden; height: 200px;">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3770.211516086782!2d72.8354924!3d19.1196773!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c9ce5304323b%3A0x6b8a8b1b1b1b1b1b!2sAndheri%20East%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1683012345678!5m2!1sen!2sin" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="enquiry-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Phone Number</label>
+                            <input type="tel" placeholder="+91 00000 00000" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="john@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Interested In</label>
+                        <select style="width: 100%; padding: 1rem; background: var(--bg-dark); border: 1px solid var(--glass-border); color: white; border-radius: 5px;">
+                            <option>Velocity Ninja RR</option>
+                            <option>Chrome Cruiser DX</option>
+                            <option>Volt Alpha S</option>
+                            <option>Urban Glide Elite</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Message</label>
+                        <textarea placeholder="Tell us about your requirements..."></textarea>
+                    </div>
+                    <button type="submit" class="btn-primary" style="width: 100%">Send Enquiry</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-col">
+                <a href="#" class="logo">VELOCITY<span>MOTORS</span></a>
+                <p style="margin-top: 1.5rem; color: var(--text-muted);">Redefining the riding experience since 2008. We bring you the best in performance, style, and engineering excellence.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#collection">Collection</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Categories</h4>
+                <ul>
+                    <li><a href="#">Sports Bikes</a></li>
+                    <li><a href="#">Cruisers</a></li>
+                    <li><a href="#">Electric</a></li>
+                    <li><a href="#">Scooters</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Newsletter</h4>
+                <p style="font-size: 0.9rem; color: var(--text-muted); margin-bottom: 1rem;">Subscribe for latest bike launches and offers.</p>
+                <div style="display: flex; gap: 10px;">
+                    <input type="email" placeholder="Your Email" style="flex:1; padding: 0.8rem; background: var(--surface); border: 1px solid var(--glass-border); color: white; border-radius: 5px;">
+                    <button class="btn-primary" style="padding: 0.8rem 1.2rem;"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Velocity Motors India. All rights reserved. Designed for Excellence.</p>
+        </div>
+    </footer>
+
+    <!-- Test Ride Modal -->
+    <div class="modal" id="testRideModal">
+        <div class="modal-content">
+            <div class="close-modal" onclick="closeModal()">&times;</div>
+            <h2 style="margin-bottom: 1rem; color: var(--primary);">Book Test Ride</h2>
+            <p style="margin-bottom: 2rem; color: var(--text-muted);">Fill in your details and we'll schedule your ride.</p>
+            <form id="modal-form">
+                <div class="form-group">
+                    <input type="text" placeholder="Full Name" required>
+                </div>
+                <div class="form-group">
+                    <input type="tel" placeholder="Phone Number" required>
+                </div>
+                <div class="form-group">
+                    <select style="width: 100%; padding: 1rem; background: var(--bg-dark); border: 1px solid var(--glass-border); color: white; border-radius: 5px;">
+                        <option>Select Bike Model</option>
+                        <option>Velocity Ninja RR</option>
+                        <option>Chrome Cruiser DX</option>
+                        <option>Volt Alpha S</option>
+                    </select>
+                </div>
+                <div class="form-group">
+                    <input type="date" required style="width: 100%; padding: 1rem; background: var(--bg-dark); border: 1px solid var(--glass-border); color: white; border-radius: 5px;">
+                </div>
+                <button type="submit" class="btn-primary" style="width: 100%">Confirm Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- Floats -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <div class="back-to-top" id="backToTop">
+        <i class="fas fa-chevron-up"></i>
+    </div>
+
+    <!-- JS Scripts -->
+    <script src="script.js"></script>
+</body>
+</html>
